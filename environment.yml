@@ -1,0 +1,12 @@
+name: upd
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - ruff
+  - pip
+  - pylint
+  - pytest
+  - pytest-cov
+  - python=3.12
+
